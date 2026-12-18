@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.1.1, pluggy-1.6.0 -- <python>
+cachedir: .pytest_cache
+rootdir: .
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1
+collecting ... collected 10 items
+
+tests/test_pipeline.py::test_load_raw_data_missing_raises PASSED         [ 10%]
+tests/test_pipeline.py::test_feature_engineering_and_zero_division_safety PASSED [ 20%]
+tests/test_pipeline.py::test_audit_quality_leakage_and_collinearity PASSED [ 30%]
+tests/test_pipeline.py::test_stratified_split_integrity_and_validation PASSED [ 40%]
+tests/test_pipeline.py::test_preprocessor_missing_indicators_and_no_inf PASSED [ 50%]
+tests/test_pipeline.py::test_pipeline_fit_and_probability_sum PASSED     [ 60%]
+tests/test_pipeline.py::test_model_trainer_and_sensitivity_sweep PASSED  [ 70%]
+tests/test_pipeline.py::test_evaluator_single_class_and_custom_thresholds PASSED [ 80%]
+tests/test_pipeline.py::test_error_analyzer_and_visualizers_incl_hgb_permutation PASSED [ 90%]
+tests/test_pipeline.py::test_cli_demo_and_missing_data_exit_cleanly PASSED [100%]
+
+============================= 10 passed in 12.94s =============================

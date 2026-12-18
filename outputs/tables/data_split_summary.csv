@@ -1,0 +1,4 @@
+﻿Split,Samples,Percentage_%,Positive_Count (TARGET=1),Negative_Count (TARGET=0),Positive_Rate_%
+Train Set (Development),215257,70.0,17377,197880,8.073
+Validation Set (Tuning & Selection),46127,15.0,3724,42403,8.073
+Test Set (Final Blind Evaluation),46127,15.0,3724,42403,8.073

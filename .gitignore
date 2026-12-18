@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Environments
+env/
+venv/
+.venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Datasets & large binary artifacts (Kaggle Home Credit CSV is >100 MB)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/models/*.joblib
+!outputs/models/.gitkeep
+outputs/demo/
+
+# OS Generated
+.DS_Store
+Thumbs.db

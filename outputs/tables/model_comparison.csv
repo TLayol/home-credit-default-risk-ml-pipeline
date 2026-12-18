@@ -1,0 +1,5 @@
+﻿Model,Preprocessing,Train_ROC_AUC,Train_PR_AUC,Train_Recall,Train_F1_Score,Val_ROC_AUC,Val_PR_AUC,Val_F2_Score,Val_F1_Score,Val_Precision,Val_Recall,Val_Accuracy,Train_Time_s
+HistGradientBoosting,Median+MissingInd + Z-Scale | OHE(Missing),0.8027,0.2874,0.7296,0.2972,0.7611,0.2495,0.4208,0.271,0.1701,0.6662,0.7107,11.8
+Logistic Regression,Median+MissingInd + Z-Scale + L2(C=1.0) | OHE(Missing),0.7473,0.2218,0.6818,0.258,0.7471,0.2295,0.4083,0.256,0.1578,0.677,0.6822,4.3
+Random Forest,Median+MissingInd + Z-Scale | OHE(Missing),0.8304,0.3145,0.7657,0.3202,0.7463,0.2299,0.4108,0.2678,0.1694,0.638,0.7183,6.23
+Baseline (DummyClassifier),Median+MissingInd + Z-Scale | OHE(Missing),0.5,0.0807,0.0,0.0,0.5,0.0807,0.0,0.0,0.0,0.0,0.9193,1.1
